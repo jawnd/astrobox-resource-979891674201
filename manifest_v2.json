@@ -20,7 +20,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "创意工坊",
+      "url": "https://jawnd.top/studio",
+      "icon": "aperture"
+    }
+  ],
   "downloads": {
     "xmb10": {
       "version": "2.0.1",
@@ -54,9 +60,6 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true,
-    "wallpaperGenerator": {
-      "configUrl": "https://raw.githubusercontent.com/jawnd/astrobox-resource-979891674201/main/wallpaper/wallpaper.json"
-    }
+    "enableAstroBoxCreatorFeatures": true
   }
 }
