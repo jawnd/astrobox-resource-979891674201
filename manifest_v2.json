@@ -60,6 +60,9 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "wallpaperGenerator": {
+      "configUrl": "https://raw.githubusercontent.com/jawnd/astrobox-resource-979891674201/main/wallpaper/wallpaper.json"
+    }
   }
 }
