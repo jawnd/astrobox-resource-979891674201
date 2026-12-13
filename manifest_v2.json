@@ -1,0 +1,62 @@
+{
+  "item": {
+    "id": "979891674201",
+    "restype": "watchface",
+    "name": "「印象集」 · 相册表盘",
+    "description": "把喜欢的瞬间，装订成腕间的印象集。\n\n以杂志封面为灵感，融合竖排叠印字、留白与个性化配色，让每一张照片都有自己的风格。\n\n✦ 自定义照片，随心裁切与缩放\n✦ 自定义竖排大字，支持英文与数字\n✦ 自由搭配主题色，时间与日期同步换色\n✦ 支持熄屏显示，保留时间与日期信息\n✦ 专属在线设计器，支持自动取色与实时预览\n✦ 创意工坊，发现、下载与分享更多设计\n\n每一次抬腕，都是喜欢的画面。",
+    "preview": [
+      "media/3-双屏版-介绍图1.webp",
+      "media/4-双屏版-介绍图2.webp",
+      "media/02_B_午后树影数码桌搭_10Pro手机之上.webp",
+      "media/07_G_复古胶片胡桃木_10Pro高俯拍.webp",
+      "media/03_C_三机纵深对角队列_雾蓝亚克力.webp"
+    ],
+    "icon": "media/2-图标.webp",
+    "cover": "media/印象集-双屏版-封面.webp",
+    "author": [
+      {
+        "name": "jawnd",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "2.0.1",
+      "file_name": "downloads/印象集_小米手环10_979891674201.bin",
+      "versionCode": 131073
+    },
+    "xmb10nfc": {
+      "version": "2.0.1",
+      "file_name": "downloads/印象集_小米手环10_979891674201.bin",
+      "versionCode": 131073
+    },
+    "xmb11": {
+      "version": "2.0.1",
+      "file_name": "downloads/印象集_小米手环11_979891674201.bin",
+      "versionCode": 131073
+    },
+    "xmb11nfc": {
+      "version": "2.0.1",
+      "file_name": "downloads/印象集_小米手环11_979891674201.bin",
+      "versionCode": 131073
+    },
+    "xmb10p": {
+      "version": "2.0.1",
+      "file_name": "downloads/印象集_小米手环10Pro_979891674201.bin",
+      "versionCode": 131073
+    },
+    "xmb9p": {
+      "version": "2.0.1",
+      "file_name": "downloads/印象集_小米手环9Pro_979891674201.bin",
+      "versionCode": 131073
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "wallpaperGenerator": {
+      "configUrl": "https://raw.githubusercontent.com/jawnd/astrobox-resource-979891674201/main/wallpaper/wallpaper.json"
+    }
+  }
+}
